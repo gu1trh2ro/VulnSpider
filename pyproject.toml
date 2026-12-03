@@ -7,6 +7,7 @@ name = "vulnspider"
 version = "0.1.0"
 description = "Input-point-based web vulnerability candidate prioritization prototype."
 readme = "README_START_HERE.md"
+license = { file = "LICENSE" }
 requires-python = ">=3.11"
 dependencies = [
     "tqdm>=4.66,<5",

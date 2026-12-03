@@ -234,6 +234,11 @@ vulnspider -u http://127.0.0.1:8899/ --verify --verify-proposer llm --llm-model 
 - [OWASP Web Security Testing Guide](https://owasp.org/www-project-web-security-testing-guide/)
 - [부산대학교 2026 졸업과제 저장소 템플릿](https://github.com/pnucse-capstone2026/Capstone-Template-2026)
 
+## 8. 라이선스
+
+이 프로젝트는 [MIT License](LICENSE)로 배포합니다.
+`reference/whspider_legacy/`의 레거시 참고 코드는 원저작자의 [MIT License](reference/whspider_legacy/LICENSE)를 따릅니다.
+
 ---
 
 <div align="center"><sub>VulnSpider · 부산대학교 정보컴퓨터공학부 · 2026 졸업과제</sub></div>
